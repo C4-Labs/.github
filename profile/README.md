@@ -22,7 +22,7 @@ O celular parado na gaveta ainda tem CPU, RAM, Wi-Fi e uma bateria que funciona 
 
 ### [headless-lab](https://github.com/C4-Labs/headless-lab)
 
-Gerenciador de apps, ZRAM/swap, bateria, touch e tela para o dia a dia de um servidor em um celular. **10 ferramentas**, documentação em português e inglês, licença MIT.
+Gerenciador de apps, ZRAM/swap, bateria, touch e tela para o dia a dia de um servidor em um celular. **11 ferramentas**, documentação em português e inglês, licença MIT.
 
 <div align="center">
 
@@ -83,7 +83,7 @@ Também ajuda: [abrir uma issue](https://github.com/C4-Labs/headless-lab/issues)
 
 **C4 Labs** builds open, safe and reversible tools that turn old Android phones into 24/7 headless servers (Termux + Magisk).
 
-- **[headless-lab](https://github.com/C4-Labs/headless-lab)** (MIT): 10 tools for app debloating with risk levels (`appctl`), swap/ZRAM (`createswap`), battery and temperature (`battery`), touch and screen control, Discord telemetry with a local web panel (`labpulse`) and a privacy-filtered device report (`hl-diag`). Docs in English and Portuguese: [c4labs.fefeh.fun](https://c4labs.fefeh.fun).
+- **[headless-lab](https://github.com/C4-Labs/headless-lab)** (MIT): 11 tools for app debloating with risk levels (`appctl`), swap/ZRAM (`createswap`), battery and temperature (`battery`), touch and screen control, Discord telemetry with a local web panel (`labpulse`) and a privacy-filtered device report (`hl-diag`). Docs in English and Portuguese: [c4labs.fefeh.fun](https://c4labs.fefeh.fun).
 - **C4 Panel Center**: first **4.0.0 beta** releases coming soon.
 
 Every tool follows three rules: **show the plan before touching anything**, **always leave a way back**, and **never block the boot**.
