@@ -22,7 +22,7 @@ O celular parado na gaveta ainda tem CPU, RAM, Wi-Fi e uma bateria que funciona 
 
 ### [headless-lab](https://github.com/C4-Labs/headless-lab)
 
-Apps, ZRAM/swap, bateria, touch e tela para o dia a dia de um servidor em um celular. **11 ferramentas**, documentação em português e inglês, licença MIT.
+Apps, ZRAM/swap, bateria, touch e tela para o dia a dia de um servidor em um celular. **11 ferramentas**, documentação em português, inglês e espanhol, licença MIT.
 
 <div align="center">
 

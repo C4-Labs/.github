@@ -22,7 +22,7 @@ El teléfono guardado en el cajón todavía tiene CPU, RAM, Wi-Fi y una batería
 
 ### [headless-lab](https://github.com/C4-Labs/headless-lab)
 
-Apps, ZRAM/swap, batería, táctil y pantalla para el día a día de un servidor dentro de un teléfono. **11 herramientas**, documentación en portugués e inglés, licencia MIT.
+Apps, ZRAM/swap, batería, táctil y pantalla para el día a día de un servidor dentro de un teléfono. **11 herramientas**, documentación en portugués, inglés y español, licencia MIT.
 
 <div align="center">
 

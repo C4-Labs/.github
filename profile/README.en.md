@@ -22,7 +22,7 @@ The phone sitting in your drawer still has a CPU, RAM, Wi-Fi and a battery that 
 
 ### [headless-lab](https://github.com/C4-Labs/headless-lab)
 
-Apps, ZRAM/swap, battery, touch and screen for the daily life of a server inside a phone. **11 tools**, docs in Portuguese and English, MIT license.
+Apps, ZRAM/swap, battery, touch and screen for the daily life of a server inside a phone. **11 tools**, docs in Portuguese, English and Spanish, MIT license.
 
 <div align="center">
 
