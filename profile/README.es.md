@@ -2,13 +2,13 @@
 
 [![pt](https://img.shields.io/badge/-🇧🇷_Português-0b1220?style=for-the-badge)](https://github.com/C4-Labs/.github/blob/main/profile/README.md) [![en](https://img.shields.io/badge/-🇺🇸_English-0b1220?style=for-the-badge)](https://github.com/C4-Labs/.github/blob/main/profile/README.en.md) [![es](https://img.shields.io/badge/-🇪🇸_Español-3dff9a?style=for-the-badge)](https://github.com/C4-Labs/.github/blob/main/profile/README.es.md)
 
-<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/banner.svg" alt="C4 Labs: ferramentas abertas para transformar Android velho em servidor" width="100%">
+<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/banner.es.svg" alt="C4 Labs: herramientas abiertas para convertir un Android viejo en servidor" width="100%">
 
 <br>
 
 [![headless-lab](https://img.shields.io/github/v/release/C4-Labs/headless-lab?style=for-the-badge&label=headless-lab&color=3dff9a&labelColor=0b1220&logo=android&logoColor=3dff9a)](https://github.com/C4-Labs/headless-lab/releases/latest)
-[![Documentação](https://img.shields.io/badge/docs-c4labs.fefeh.fun-f472b6?style=for-the-badge&logo=materialformkdocs&logoColor=white&labelColor=0b1220)](https://c4labs.fefeh.fun)
-[![Licença MIT](https://img.shields.io/github/license/C4-Labs/headless-lab?style=for-the-badge&color=8b98a5&labelColor=0b1220)](https://github.com/C4-Labs/headless-lab/blob/master/LICENSE)
+[![Documentación](https://img.shields.io/badge/docs-c4labs.fefeh.fun-f472b6?style=for-the-badge&logo=materialformkdocs&logoColor=white&labelColor=0b1220)](https://c4labs.fefeh.fun)
+[![Licencia MIT](https://img.shields.io/github/license/C4-Labs/headless-lab?style=for-the-badge&color=8b98a5&labelColor=0b1220)](https://github.com/C4-Labs/headless-lab/blob/master/LICENSE)
 
 </div>
 
@@ -26,7 +26,7 @@ Apps, ZRAM/swap, batería, táctil y pantalla para el día a día de un servidor
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/terminal.svg" alt="Termux · Galaxy A03 Core" width="640">
+<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/terminal.en.svg" alt="Termux · Galaxy A03 Core" width="640">
 
 <sub>Salidas reales del Galaxy A03 Core, resumidas para que quepan.</sub>
 
@@ -59,7 +59,7 @@ La próxima versión está en **beta** en `master`: mira el [changelog](https://
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/c4-panel-center.svg" alt="C4 Panel Center 4.0.0 beta" width="560">
+<img src="https://raw.githubusercontent.com/C4-Labs/.github/main/profile/assets/c4-panel-center.es.svg" alt="C4 Panel Center 4.0.0 beta" width="560">
 
 </div>
 
